@@ -2,10 +2,14 @@ package com.airtribe.learntrack.entity;
 import com.airtribe.learntrack.entity.Enrollment;
 public class Student extends Person {
 
-    Person person = new Person(name , type, active);
+    String firstName;
+    String lastName;
+    String email;
 
-    public Student(String personName, String type, Boolean active, Enrollment enrollment) {
-        super(personName, type, active);
+    Person person = new Person(type, active);
+
+    public Student(String firstName, String lastName, String type, Boolean active, Enrollment enrollment) {
+        super(type, active);
         Enrollment enrollment1 = enrollment;
     }
 }

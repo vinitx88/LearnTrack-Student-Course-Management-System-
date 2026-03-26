@@ -1,17 +1,8 @@
 package com.airtribe.learntrack.entity;
 
 public class Person {
-    String name;
     String type;
     Boolean active;
-
-    public String getName() {
-        return name;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }
 
     public String getType() {
         return type;
@@ -29,8 +20,7 @@ public class Person {
         this.active = active;
     }
 
-    public Person(String personName, String type, Boolean active) {
-        setName(personName);
+    public Person(String type, Boolean active) {
         setType(type);
         setActive(active);
     }
