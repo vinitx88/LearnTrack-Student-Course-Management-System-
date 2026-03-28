@@ -1,28 +1,25 @@
 package com.airtribe.learntrack.entity;
 
 public class Person {
-    String type;
-    Boolean active;
+    protected int id;
+    protected String firstName;
+    protected String lastName;
+    protected String email;
 
-    public String getType() {
-        return type;
+    public Person() {}
+
+    public Person(int id, String firstName, String lastName, String email) {
+        this.id = id;
+        this.firstName = firstName;
+        this.lastName = lastName;
+        this.email = email;
     }
 
-    public void setType(String type) {
-        this.type = type;
+    public int getId() {
+        return id;
     }
 
-    public Boolean getActive() {
-        return active;
+    public String getDisplayName() {
+        return firstName + " " + lastName;
     }
-
-    public void setActive(Boolean active) {
-        this.active = active;
-    }
-
-    public Person(String type, Boolean active) {
-        setType(type);
-        setActive(active);
-    }
-
 }
